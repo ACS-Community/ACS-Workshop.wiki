@@ -1,5 +1,5 @@
 - [11th ACS Workshop 2014 (Garching, Germany)] (https://ictwiki.alma.cl/twiki/bin/view/Main/EleventhAcsWorkshop) - **November 4th to 6th, 2014**
-- [10th ACS Workshop 2014 (Sao Paulo, Brazil)](https://www.llamaobservatory.org/do/view/Computing/ACSTrainingCourse) - _(restricted access to LLAMA staff)_
+- [10th ACS Workshop 2014 (Sao Paulo, Brazil)](https://www.llamaobservatory.org/do/view/Computing/ACSTrainingCourse)
 - [9th ACS Workshop 2013 (Socorro, NM, USA )](https://ictwiki.alma.cl/twiki/bin/view/Control/AlmaSwWorkshop2013) - _(restricted access to ALMA staff)_
 - [8th ACS Workshop 2012 (Asiago, Italy)](http://astri.me.oa-brera.inaf.it/Astri/view/Main/AstriAcsWorkshop) - _(restricted access to ASTRI staff)_
 - [7th ACS Workshop 2010 (Antofagasta, Chile)](http://acsworkshop.disc.ucn.cl/home)
