@@ -1,3 +1,10 @@
+## Upcoming Workshops
+
+_No upcoming Workshops_
+
+
+## Past Workshops
+
 - [11th ACS Workshop and Advanced Course 2014 (Garching, Germany)] (https://ictwiki.alma.cl/twiki/bin/view/Main/EleventhAcsWorkshop)
 - [10th ACS Workshop 2014 (Sao Paulo, Brazil)](https://www.llamaobservatory.org/do/view/Computing/ACSTrainingCourse)
 - [9th ACS Workshop 2013 (Socorro, NM, USA )](https://ictwiki.alma.cl/twiki/bin/view/Main/AlmaSwWorkshop2013)
@@ -9,3 +16,7 @@
 - [3rd ACS Workshop and Advanced Course 2007 (Garching, Germany)](https://ictwiki.alma.cl/twiki/bin/view/Main/AcsWorkshopAndAdvancedCourse2007)
 - [2nd ACS Workshop 2005 (Geneva, Switzerland)](https://ictwiki.alma.cl/twiki/bin/view/Main/AcsWorkshop2005)
 - [1st ACS Workshop 2004 (Garching, Germany)](https://ictwiki.alma.cl/twiki/bin/view/Main/AcsWorkshop)
+
+## ACS Course Conclusions
+
+At the end of every workshop the instructors provide conclusions and suggestions on the overall experience. A document summarizing all conclusions from the 2009 to 2014 editions is available [here](https://github.com/ACS-Community/documents/blob/master/AcsWorkshop%20Conclusions%20Summary.pdf).
