@@ -11,7 +11,7 @@ _No upcoming Workshops_
  - [Course code repo](https://github.com/ACS-Community/ACS-Workshop/tree/LOS-2014)
 - [9th ACS Workshop 2013 (Socorro, NM, USA )](https://ictwiki.alma.cl/twiki/bin/view/Main/AlmaSwWorkshop2013)
  - [Course code repo](https://github.com/ACS-Community/ACS-Workshop/tree/SORT-2013)
-- [8th ACS Workshop 2012 (Asiago, Italy)](http://astri.me.oa-brera.inaf.it/Astri/view/Main/AstriAcsWorkshop) - _(access restricted to ASTRI staff)_
+- [8th ACS Workshop 2012 (Asiago, Italy)](http://astri.me.oa-brera.inaf.it/Astri/view/Main/AstriAcsWorkshop)
  - [Course code repo](https://github.com/ACS-Community/ACS-Workshop/tree/SORT-2012)
 - [7th ACS Workshop 2010 (Antofagasta, Chile)](http://acsworkshop.disc.ucn.cl/home)
  - [Course code repo](https://github.com/ACS-Community/ACS-Workshop/tree/SORT-2010)
