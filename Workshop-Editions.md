@@ -1,7 +1,6 @@
 ## Upcoming Workshops
 
-_No upcoming Workshops_
-
+- [12th ACS Workshop 2014 (Universidad La Frontera, Temuco, Chile)]
 
 ## Past Workshops
 
