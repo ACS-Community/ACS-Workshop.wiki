@@ -4,19 +4,15 @@
 '''Instructors''': Jorge Ibsen, Arturo Hoffstad, Tzu-Chiang Shen, Rubén Soto   <br/>
 '''Participants''': 
 {| border="1"
-! Elemento
-! Cantidad
-! Precio
-|Name
-|Manzana
-|12 333,00
+! Name
+! Institution
+! Experience
 |-
-|Pan
-|Pastel
-|500,00
+|Mario Garces
+|Joint ALMA Observatory
+|C++, Java
 |-
-|Mantequilla
-|Helado
-|1,00
+|NN
+|Organization
+|TBA
 |}
-   * Mario Garcés, Joint ALMA Observatory
