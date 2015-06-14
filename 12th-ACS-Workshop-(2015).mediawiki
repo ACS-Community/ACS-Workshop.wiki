@@ -10,7 +10,7 @@
 |-
 |Mario Garces
 |Joint ALMA Observatory
-|C++, Java
+|C++, Java, Python
 |-
 |NN
 |Organization
