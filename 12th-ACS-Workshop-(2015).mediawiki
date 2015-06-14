@@ -3,7 +3,7 @@
 '''Location''': Universidad La Frontera, Temuco, Chile <br/>
 '''Instructors''': Jorge Ibsen, Arturo Hoffstad, Tzu-Chiang Shen, Rubén Soto <br/>
 '''Participants''': 
-{| border="1"
+{|
 ! Name
 ! Institution
 ! Experience
