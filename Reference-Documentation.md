@@ -1,14 +1,17 @@
 ## ALMA Common Software (links to ALMA Pages)
-   * [[http://www.eso.org/projects/alma/develop/acs/OnlineDocs/index.html][Official ACS documentation]] (outdated)
-   * [[http://www.eso.org/projects/alma/develop/acs/OnlineDocs/index.html#APIDocumentation][ACS 2014.2 API]]
-   * [[https://ictwiki.alma.cl/twiki/bin/view/Main/ReleaseNotes][Release notes]]
-   * [[https://ictwiki.alma.cl/twiki/bin/view/Main/AcsFAQ][ACS FAQs]]
-   * Official SVN RO repository (hosted at ESO): http://svnhq36.hq.eso.org/p36
+
+   * [Official ACS documentation] (http://www.eso.org/projects/alma/develop/acs/OnlineDocs/index.html). Warning, some infi may be outdated
+   * [ACS 2014.2 API](http://www.eso.org/projects/alma/develop/acs/OnlineDocs/index.html#APIDocumentation)
+   * [Release notes](https://ictwiki.alma.cl/twiki/bin/view/Main/ReleaseNotes)
+   * [ACS FAQs](https://ictwiki.alma.cl/twiki/bin/view/Main/AcsFAQ)
+   * Official SVN RO repository (hosted at ESO): <http://svnhq36.hq.eso.org/p36>
+
 ## ACS Community (github)
    * [Main github entry point](https://github.com/ACS-Community)
    * [ACS Community github wiki](https://github.com/ACS-Community/ACS/wiki)
    * [Issue tracker](https://github.com/ACS-Community/ACS/issues)
    * ACS Community github repository: <https://github.com/ACS-Community/ACS.git>
+
 ## Programming Languages
 ### C++
    * *[[http://www.amazon.com/C%2B%2B-Programming-Language-Special-3rd/dp/0201700735/ref=sr_1_1/103-6613252-1796602?ie=UTF8&s=books&qid=1183367179&sr=1-1][The C++ Programming Language]]*, Bjarne Stroustrup, Addison-Wesley Professional, ISBN 0-201-70073-2.
