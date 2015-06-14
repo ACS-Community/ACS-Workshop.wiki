@@ -4,7 +4,10 @@
 '''Instructors''': Jorge Ibsen, Arturo Hoffstad, Tzu-Chiang Shen, Rubén Soto   <br/>
 '''Participants''': 
 {| border="1"
-|Naranja
+! Elemento
+! Cantidad
+! Precio
+|Name
 |Manzana
 |12 333,00
 |-
