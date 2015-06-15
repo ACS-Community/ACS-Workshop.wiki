@@ -9,5 +9,4 @@ It is assumed that attendees to an ACS workshop are sufficiently knowledgeable a
 - [Workshop Editions](Workshop Editions)
 - [Reference Documentation](Reference Documentation)
 - [Course Outline](Course Outline)
-- [Course material](Course material) (TBD)
 
