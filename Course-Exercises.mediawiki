@@ -118,12 +118,12 @@ user> getTemplate
 and navigate the text menu as follows:
 * <tt> directoryStructure -> create WS_MODROOT area  ->  <module_name> </tt>
 Inside the ICD module, run make all to compile the IDL files and generate all stubs and skeletons.
-<nowiki>
+<code>
 user> cd ~/<local repository>/ICD/src; 
 user> make clean all install 
 user> cd ˜/<local repository>/<module name>/src
 user> make clean all install 
-</nowiki>
+</code>
 
 == Group Exercise #3: LOS Development ==
 === First Day ===
