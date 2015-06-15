@@ -16,14 +16,14 @@ The development will have a fixed deadline (last day of the course) and will be 
 
 To declare the project a success the software should be able to perform an automatic observation of at least one proposal composed of one target.
 
-== Legacy software ==
+== Legacy software ===
 
-The following components coming from external projects are available and will be used. They are all located inside the =LOS/EXTERNAL= module in git:
+The following components coming from external projects are available and will be used. They are all located inside the ''OSTM/EXTERNAL'' module in git:
 
 * Console
 * Telescope !DevIO (simulated)
 
-== Requirements ===
+== Requirements ==
 
 === Actors ===
 
