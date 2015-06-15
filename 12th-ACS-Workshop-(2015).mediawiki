@@ -4,9 +4,9 @@
 '''Instructors''': Jorge Ibsen, Arturo Hoffstad, Tzu-Chiang Shen, Rubén Soto <br/>
 
 Please:
-   * Bring your own laptop (minimal requirements, 4GB RAM, 50 GB of free disk space, reasonable fast CPU)
-   * Install VmWare player as a virtualization appliance 
-   * Import VmWare image (to be available shortly before the course starts)
+* Bring your own laptop (minimal requirements, 4GB RAM, 50 GB of free disk space, reasonable fast CPU)
+* Install VmWare player as a virtualization appliance 
+* Import the ACS Course VmWare image (to be available shortly before the course starts)
 
 =='''Participants'''==
 {|
