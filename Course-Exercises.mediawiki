@@ -17,12 +17,12 @@ Instructions to change the hostname of your virtual machine can be found in this
 # virtual machine <vm_name>
 192.168.0.XXX   <vm_name>.<domain> <vm_name>
 </verbatim>
-=== <tt>alma</tt> unix group ==
+=== <tt>alma</tt> unix group ===
 An <tt>alma</tt>  unix group with GID 335 should be created in your environment. This is strictly speaking just a convention, but since many scripts may make reference to this group, having it may make life simpler. If you don't have it, simple add it using the <tt>groupadd</tt> command:
 <nowiki>
 # /usr/sbin/groupadd -g 335 alma
 </nowiki>
-=== Users===
+=== Users ===
 The following unix users will be used in the course during the development:
 * its: for integration
 * teamt: telescope development
