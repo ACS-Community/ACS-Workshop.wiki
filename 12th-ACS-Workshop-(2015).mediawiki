@@ -53,7 +53,40 @@ Please:
 | TBD
 | All
 |-
+| '''Day 2'''
+|
+|
+|-
+| '''09:00 - 13:00'''
+| TBD
+| All
+|-
+| '''13:00 - 14:30'''
+| Lunch
+| All
+|-
+| '''15:00 - 18:30'''
+| TBD
+| All
+|-
+| '''Day 3'''
+|
+|
+|-
+| '''09:00 - 13:00'''
+| TBD
+| All
+|-
+| '''13:00 - 14:30'''
+| Lunch
+| All
+|-
+| '''15:00 - 18:30'''
+| TBD
+| All
+|-
 |}
+
 | *Time* | *Activity* | *Guiding instructor* |
 | 09:00-09:20 | Welcome. Workshop introduction. _Language Definition: English, Spanish, Portuñol?_ Who is who | All   |
 | 09:20-09:40 | [[%PUBURLPATH%/%WEB%/%TOPIC%/00_-_LLAMAS.pdf][The LLAMA Software. What needs to be done, who will do it, how will it get done]]  | All participants  |
