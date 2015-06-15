@@ -7,10 +7,10 @@ To run the CentOS VmWare virtual machine (32 bits) containing the ACS release yo
 The network is configured to assign a fixed IP address to each virtual machine.
 
 Instructions to change the hostname of your virtual machine can be found in this article: http://www.rackspace.com/knowledge_center/article/centos-hostname-change. To facilitate name resolution, the hosts file in your virtual box should include an entry for each virtual machine used during the course:
-<verbatim>
+<nowiki>
 # virtual machine <vm_name>
 192.168.0.XXX   <vm_name>.<domain> <vm_name>
-</verbatim>
+</nowiki>
 === <tt>alma</tt> unix group ===
 An <tt>alma</tt>  unix group with GID 335 should be created in your environment. This is strictly speaking just a convention, but since many scripts may make reference to this group, having it may make life simpler. If you don't have it, simple add it using the <tt>groupadd</tt> command:
 <nowiki>
@@ -30,16 +30,16 @@ Add them to your machine using the =useradd= command:
 </nowiki>
 == Before you begin ==
 1 Check that your machine is booting correctly and getting a fixed IP address
-1 Check that =almamgr= account exits and that you can login to it
-1 Check that the =/alma/ACS-2014.2/= directory exists and is populated
+1 Check that <tt>almamgr</tt> account exits and that you can login to it
+1 Check that the <tt>/alma/ACS-2014.2/</tt> directory exists and is populated
 1 Check that your development account is using a bash shell
-** Simply run =echo $SHELL= and check that the output reads =/bin/bash=
+** Simply run <tt>echo $SHELL</tt> and check that the output reads <tt>/bin/bash</tt>
 1 Create the course users in your virtual machine. 
 ** Use the same UIDs across the virtual machines to make the global configuration consistent
 == Group Exercise #1: Setting up an ACS work environment ==
 === Setting up the ACS environment variables ===
 1 Login as the main user assign to your machine (f.i. =teamt=)
-1 Create a =.acs= directory
+1 Create a <tt>.acs</tt> directory
 <nowiki>
 [user@host]$ cp -r /alma/ACS-2014.2/ACSSW/config/.acs $HOME
 </nowiki>
@@ -57,7 +57,7 @@ user>
 </nowiki>
 === Starting/stopping ACS services and running the tools ===
 1 Start the ACS Command Center typing <tt>acscommandcenter</tt> at the command line
-1 Start ACS services and manager pressing the start button on the GUI. Alternatively, type =acsStart= at the command line
+1 Start ACS services and manager pressing the start button on the GUI. Alternatively, type <tt>acsStart</tt> at the command line
 1 Start containers. ACS default demo containers are named:
 ** bilboContainer (C++)
 **  frodoContainer (Java)
@@ -136,7 +136,7 @@ The tasks for the second day are to create a first automatic component test, a f
 * 30% First integration with at least manual tests
 * 60% Core per-component functionality ready
 * 100% Run of integrated system at the end of the day
-== Group Exercise #4: LOS Integration ==
+== Group Exercise #4: OSTM Integration ==
 The task for the third day is to add errors and logging to each component and fully integrate the system to run an automatic observation. Progress metrics are:
 * 30% Logging and Error handling coding
 * 60% Integrated test before lunch, identifying critical path
