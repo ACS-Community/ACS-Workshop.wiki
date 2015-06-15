@@ -2,17 +2,11 @@ This page contains information about the general setup for the course project an
 
 == General Setup ==
 === Course virtual machine ===
-To run the !CentOS5 vmware virtual machine (32 bits) containing the ACS release 2014.2 you'll need the latest version of vmware player (linux, windows), vmware workstation (linux, windows) or vmware fusion (mac). To reduce the load on the host machine, you may choose to run at user level 3 (no graphical environment). In this case, your host environment should be able to open an xterm and ssh connections to the guest OS.
+To run the CentOS VmWare virtual machine (32 bits) containing the ACS release you'll need the latest version of VmWare player (linux, windows), VmWare workstation (linux, windows) or VmWare fusion (mac). To reduce the load on the host machine, you may choose to run at user level 3 (no graphical environment). In this case, your host environment should be able to open an xterm and ssh connections to the guest OS.
 === Network ===
-The network is configured to assign a fixed IP address to each virtual machine. The course virtual machines will be named:
-|  *Name*  |  *Resp*  |  *user*  |  *IP  (192.168.0.)*  | *Module*  |
-|  database  |  [[Main.GuillermoGCastro][Guigue]]  |  teamd  |  111  | !DataBase  |  
-|  instrument  |  Danilo, Pedro  |  teami  |  114  | Instrument  |
-|  telescope  |  [[Main.FedericoBareilles][Fede]], Leandro, Fernando  |  teamt  |  110   | Telescope  |
-|  scheduler  |  [[Main.CesarStrauss][César]], Roberto, Zulema  |  teams  |  117  | Scheduler  |
-|  integration  |  [[Main.TomasIStaig][Tomás]], Jorge  |  cts  |  112  | N/A  |
+The network is configured to assign a fixed IP address to each virtual machine.
 
-Instructions to change the hostname of your virtual machine can be found in this article: [[http://www.rackspace.com/knowledge_center/article/centos-hostname-change][CentOS name change]]. To facilitate name resolution, the hosts file in your virtual box should include an entry for each virtual machine used during the course:
+Instructions to change the hostname of your virtual machine can be found in this article: http://www.rackspace.com/knowledge_center/article/centos-hostname-change. To facilitate name resolution, the hosts file in your virtual box should include an entry for each virtual machine used during the course:
 <verbatim>
 # virtual machine <vm_name>
 192.168.0.XXX   <vm_name>.<domain> <vm_name>
