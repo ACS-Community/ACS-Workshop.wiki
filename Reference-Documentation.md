@@ -38,6 +38,6 @@
       * [C++](http://www.omg.org/technology/documents/formal/c++.htm)
       * [Java](http://www.omg.org/technology/documents/formal/omg_idl_to_java_language_mapping.htm)
       * [Python](http://www.omg.org/technology/documents/formal/python.htm)
-   * [Basic Java Mapping](http://documentation.progress.com/output/Iona/orbix/gen3/33/html/orbix33java_pguide/Mapping31.html)
    * [Basic C++ Mapping](http://docs.oracle.com/cd/E13211_01/wle/cref/member.htm)
-   * In Java the array is simply an array of the user defined type
+   * [Basic Java Mapping](http://documentation.progress.com/output/Iona/orbix/gen3/33/html/orbix33java_pguide/Mapping31.html)
+      * In Java the array is simply an array of the user defined type
