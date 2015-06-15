@@ -116,7 +116,7 @@ user> cd ~/<local repository>
 user> getTemplate
 </nowiki>
 and navigate the text menu as follows:
-* <tt>directoryStructure</tt> -> <tt>create WS_MODROOT area</tt> -> <tt><module_name>/<tt>
+* <tt>directoryStructure</tt> -> <tt>create WS_MODROOT area</tt> -> <tt><module_name></tt>
 Inside the ICD module, run make all to compile the IDL files and generate all stubs and skeletons.
 <nowiki>
 user> cd ~/<local repository>/ICD/src; 
