@@ -2,8 +2,8 @@
 '''Date''': August 3 to 6, 2015  <br/>
 '''Location''': Universidad La Frontera, Temuco, Chile <br/>
 '''Instructors''': Jorge Ibsen, Arturo Hoffstad, Tzu-Chiang Shen, Rubén Soto <br/>
-'''Course Project''': [Observatory Software Toy Model](Observatory Software Toy Model) <br/>
-'''Course Exercises''': [Course Exercises](Course Exercises) <br/>
+'''Course Project''': [Observatory Software Toy Model] (Observatory Software Toy Model) <br/>
+'''Course Exercises''': [Course Exercises] (Course Exercises) <br/>
 
 Please:
 * Bring your own laptop (minimal requirements, 4GB RAM, 50 GB of free disk space, reasonable fast CPU)
