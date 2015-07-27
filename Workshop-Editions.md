@@ -1,6 +1,6 @@
 ## Upcoming Workshops
 
-- [12th ACS Workshop 2015 (August 3 to 6 2015, Universidad La Frontera, Temuco, Chile)] (12th ACS Workshop 2015)
+- [12th ACS Workshop 2015 (August 17 to 20 2015, Universidad La Frontera, Temuco, Chile)] (12th ACS Workshop 2015)
 
 ## Past Workshops
 
