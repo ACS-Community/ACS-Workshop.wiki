@@ -1,7 +1,7 @@
 == General Information ==
 '''Date''': August 17 to 20, 2015  <br/>
 '''Location''': Universidad La Frontera, Temuco, Chile <br/>
-'''Instructors''': Jorge Ibsen, Arturo Hoffstad, Tzu-Chiang Shen, Rubén Soto <br/>
+'''Instructors''': Jorge Ibsen, Arturo Hoffstadt, Tzu-Chiang Shen, Rubén Soto <br/>
 '''Course Project''': [[Observatory Software Toy Model]] <br/>
 '''Course Exercises''': [[Course Exercises]] <br/>
 
