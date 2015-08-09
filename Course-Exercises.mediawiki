@@ -2,7 +2,7 @@ This page contains information about the general setup for the course project an
 
 == General Setup ==
 === Course virtual machine ===
-To run the CentOS VmWare virtual machine (64 bits) containing the ACS release you'll need the latest version of VmWare player (linux, windows), VmWare workstation (linux, windows) or VmWare fusion (mac). To reduce the load on the host machine, you may choose to run at user level 3 (no graphical environment). In this case, your host environment should be able to open an xterm and ssh connections to the guest OS.
+To run the CentOS VirtualBox virtual machine (64 bits) containing the ACS release you'll need the latest version of VirtualBox (linux, windows). To reduce the load on the host machine, you may choose to run at user level 3 (no graphical environment). In this case, your host environment should be able to open an xterm and ssh connections to the guest OS.
 === Network ===
 The network is configured to assign a fixed IP address to each virtual machine.
 
