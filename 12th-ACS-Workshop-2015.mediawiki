@@ -8,7 +8,7 @@
 Please:
 * Bring your own laptop (minimal requirements, 4GB RAM, 50 GB of free disk space, reasonable fast CPU, 64 bit OS)
 * Install VirtualBox as a virtualization appliance 
-* Import the ACS Course VmWare image (to be available shortly before the course starts)
+* Import the ACS Course image (to be available shortly before the course starts)
 
 =='''Participants'''==
 {|
