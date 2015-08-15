@@ -85,11 +85,11 @@ Please:
 |-
 | 14:20 - 14:50 
 | Software deployment: The configuration database (Arturo)
-| Arturo Hoffstatd 
+| Arturo Hoffstadt 
 |-
 | 14:50 - 15:20 
 | Demonstration: Setting up a test CDB with simulated components and a simple python component client 
-| Arturo Hoffstatd
+| Arturo Hoffstadt 
 |-
 | 14:50 - 15:20 
 | Coffe break
@@ -137,7 +137,7 @@ Please:
 |-
 | 13:30 - 13:50
 | Characteristic components: BACI Properties and DevIOs
-| Arturo Hoffstatd
+| Arturo Hoffstadt
 |-
 | 13:50 - 15:30
 | Group exercise: Component functionality development (continued)
