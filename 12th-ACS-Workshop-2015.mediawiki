@@ -163,12 +163,12 @@ Please:
 |
 |
 |-
-| 09:00 - 10:20
-| TBD
-| All
+| 09:00 - 09:30
+| Question and answers from previous day
+| Jorge Ibsen 
 |-
-| 10:20 - 10:30
-| Coffee Break
+| 09:30 - 11:00
+| Group exercise: Component functionality development (continued): Logging and error handling additions
 | All
 |-
 | 13:00 - 14:30
