@@ -56,7 +56,7 @@ Please:
 | All
 |-
 | 10:40 - 11:00
-| [http://www.google.cl Component/Container Model and Lifecycle Management]
+| [https://ictwiki.alma.cl/twiki/pub/Main/EleventhAcsWorkshop/02-_ACS_-_Component-Container.pdf Model and Lifecycle Management]
 | Tzu-Chiang Shen
 |-
 | 11:00 - 11.20
