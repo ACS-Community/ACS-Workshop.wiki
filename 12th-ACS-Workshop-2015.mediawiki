@@ -56,28 +56,28 @@ Please:
 | All
 |-
 | 10:40 - 11:00
-| Component/Container Model and Lifecycle Management (Tzu)  
-| All
+| Component/Container Model and Lifecycle Management 
+| Tzu-Chiang Shen
 |-
 | 11:00 - 11.20
-| A walk through ACS functionality (Arturo)
-| All
+| A walk through ACS functionality
+| Tzu-Chiang Shen 
 |-
 | 11:20 - 12:10 
 | Group Exercise: Setting up the ACS working environment
 | All
 |-
 | 12:10 - 12:30 
-| Project definition and group assignments (Ruben)
-| All
+| Project definition and group assignments
+| Jorge Ibsen
 |-
 | 12:30 - 13:30 
 | Lunch break
 | All
 |-
 | 13:30 - 14:00 
-| Project life-cycle and software engineering basics (Ruben)
-| All
+| Project life-cycle and software engineering basics
+| Ruben Soto 
 |-
 | 14:00 - 14:20 
 | Group exercise: Setting up a development environment
@@ -85,19 +85,19 @@ Please:
 |-
 | 14:20 - 14:50 
 | Software deployment: The configuration database (Arturo)
-| All
+| Arturo Hoffstatd 
 |-
 | 14:50 - 15:20 
-| Demonstration: Setting up a test CDB with simulated components and a simple python component client  (Arturo)
-| All
+| Demonstration: Setting up a test CDB with simulated components and a simple python component client 
+| Arturo Hoffstatd
 |-
 | 14:50 - 15:20 
 | Coffe break
 | All
 |-
 | 15:30 - 16:00 
-| Component implementation guidelines (Ruben)
-| All
+| Component implementation guidelines
+| Ruben Soto 
 |-
 | 16:00 - 17:15 
 | Group discussion: plans for next day.
@@ -107,28 +107,56 @@ Please:
 |
 |
 |-
-| 09:00 - 10:20
-| TBD
+| 09:00 - 09:30
+| Test driven development and automatic unit testing
+| Tzu-Chiang Shen
+|-
+| 09:30 - 10:00
+| Group exercise: First test and commit
 | All
 |-
-| 10:20 - 10:30
-| Coffee Break
+| 10:00 - 10:15
+| Group exercise: First integration
 | All
 |-
-| 13:00 - 14:30
-| Lunch
+| 10:15 - 10:45
+| Logging Systems Error Systems
+| Ruben Soto 
+|-
+| 10:45 - 11:00
+| Coffee break
 | All
 |-
-| 14:30 - 16:20
-| TBD
+| 11:00 - 12:30
+| Group exercise: Component functionality development
 | All
 |-
-| 16:20 - 16:30 
-| Coffee Break
+| 12:30 - 13:30
+| Lunch break
 | All
 |-
-| 16:30 - 18:30
-| TBD
+| 13:30 - 13:50
+| Characteristic components: BACI Properties and DevIOs
+| Arturo Hoffstatd
+|-
+| 13:50 - 15:30
+| Group exercise: Component functionality development (continued)
+| All
+|-
+| 15:30 - 15:40
+| Coffee break
+| All
+|-
+| 15:40 - 17:00 
+| Group exercise: Component functionality development (continued)
+| All
+|-
+| 17:00 - 17:20
+| Group exercise: Last integration of the day
+| All
+|-
+| 17:20 - 17:30
+| Group discussion: plans for last day
 | All
 |-
 | '''Day 3'''
