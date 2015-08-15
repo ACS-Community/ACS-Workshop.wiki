@@ -43,24 +43,40 @@ Please:
 |
 |
 |-
-| 09:00 - 10:20
-| TBD
+| 09:00 - 09:30
+| Jorge Ibsen's welcome and introduction. Who is who. 
 | All
 |-
-| 10:20 - 10:30
-| Coffee Break
+| 09:30 - 10:30
+| Introduction to the ALMA Common Software Framework (Jorge) 
 | All
 |-
-| 13:00 - 14:30
-| Lunch
+| 10:30 - 10:40
+| Coffee break
 | All
 |-
-| 14:30 - 16:20
-| TBD
+| 10:40 - 11:00
+| Component/Container Model and Lifecycle Management (Tzu)  
 | All
 |-
-| 16:20 - 16:30 
-| Coffee Break
+| 11:00 - 11.20
+| A walk through ACS functionality (Arturo)
+| All
+|-
+| 11:20 - 12:10 
+| Group Exercise: Setting up the ACS working environment
+| All
+|-
+| 12:10 - 12:30 
+| Project definition and group assignments (Ruben)
+| All
+|-
+| 12:30 - 13:30 
+| Lunch break
+| All
+|-
+| 13:30 - 14:00 
+| Project life-cycle and software engineering basics (Ruben)
 | All
 |-
 | 16:30 - 18:30
