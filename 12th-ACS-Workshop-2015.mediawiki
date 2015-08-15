@@ -56,7 +56,7 @@ Please:
 | All
 |-
 | 10:40 - 11:00
-| [[http://www.google.com][Component/Container Model and Lifecycle Management]]
+| [Component/Container Model and Lifecycle Management]
 | Tzu-Chiang Shen
 |-
 | 11:00 - 11.20
