@@ -79,8 +79,28 @@ Please:
 | Project life-cycle and software engineering basics (Ruben)
 | All
 |-
-| 16:30 - 18:30
-| TBD
+| 14:00 - 14:20 
+| Group exercise: Setting up a development environment
+| All
+|-
+| 14:20 - 14:50 
+| Software deployment: The configuration database (Arturo)
+| All
+|-
+| 14:50 - 15:20 
+| Demonstration: Setting up a test CDB with simulated components and a simple python component client  (Arturo)
+| All
+|-
+| 14:50 - 15:20 
+| Coffe break
+| All
+|-
+| 15:30 - 16:00 
+| Component implementation guidelines (Ruben)
+| All
+|-
+| 16:00 - 17:15 
+| Group discussion: plans for next day.
 | All
 |-
 | '''Day 2'''
