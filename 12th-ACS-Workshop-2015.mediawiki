@@ -31,7 +31,7 @@ Please:
 ! Activity
 ! instructor
 |-
-| '''Day 0'''
+| '''Day 0. Monday, 2015/Aug/17'''
 |
 |
 |-
@@ -39,7 +39,7 @@ Please:
 | Welcome, Introductions and Workshop plan
 | All
 |-
-| '''Day 1'''
+| '''Day 1. Tuesday, 2015/Aug/18'''
 |
 |
 |-
@@ -103,7 +103,7 @@ Please:
 | Group discussion: plans for next day.
 | All
 |-
-| '''Day 2'''
+| '''Day 2. Wednesday, 2015/Aug/19'''
 |
 |
 |-
@@ -159,7 +159,7 @@ Please:
 | Group discussion: plans for last day
 | All
 |-
-| '''Day 3'''
+| '''Day 3. Thursday, 2015/Aug/20'''
 |
 |
 |-
