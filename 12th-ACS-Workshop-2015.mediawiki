@@ -171,20 +171,36 @@ Please:
 | Group exercise: Component functionality development (continued): Logging and error handling additions
 | All
 |-
-| 13:00 - 14:30
+| 11:00 - 11:10
+| Coffee break
+| All
+|-
+| 11:10 - 12:10
+| Group exercise: Component functionality development (continued)
+| All
+|-
+| 12:10 - 12:30
+| Discussion: Where do we stand, plans to finish the course project
+| All
+|-
+| 12:30 - 13:30
 | Lunch
 | All
 |-
-| 14:30 - 16:20
-| TBD
+| 13:30 - 15:00
+| Group exercise: Finishing the component and test development
 | All
 |-
-| 16:20 - 16:30 
+| 15:00 - 15:10 
 | Coffee Break
 | All
 |-
-| 16:30 - 18:30
-| TBD
+| 15:10 - 17:00
+| Group exercise: Final project integration and testing
+| All
+|-
+| 17:00 - 17:30
+| Round table: Final discussion and conclusions
 | All
 |-
 |}
