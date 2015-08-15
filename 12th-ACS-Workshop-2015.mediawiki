@@ -29,7 +29,7 @@ Please:
 {|
 ! Time
 ! Activity
-! Guiding instructor
+! instructor
 |-
 | '''Day 0'''
 |
@@ -44,12 +44,12 @@ Please:
 |
 |-
 | 09:00 - 09:30
-| Jorge Ibsen's welcome and introduction. Who is who. 
-| All
+| Welcome and introduction. Who is who. 
+| Jorge Ibsen
 |-
 | 09:30 - 10:30
-| Introduction to the ALMA Common Software Framework (Jorge) 
-| All
+| Introduction to the ALMA Common Software Framework 
+| Jorge Ibsen
 |-
 | 10:30 - 10:40
 | Coffee break
