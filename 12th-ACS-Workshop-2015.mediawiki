@@ -30,7 +30,7 @@ Please:
 ! Time
 ! Activity
 ! Instructor
-| Presentation
+! Presentation
 |-
 | '''Day 0. Monday, 2015/Aug/17'''
 |
