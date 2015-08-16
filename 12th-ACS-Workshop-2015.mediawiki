@@ -40,6 +40,7 @@ Please:
 | 14:00 - 17:30
 | Welcome, Introductions and Workshop plan
 | All
+|
 |-
 | '''Day 1. Tuesday, 2015/Aug/18'''
 |
@@ -53,6 +54,7 @@ Please:
 | 09:30 - 10:30
 | Introduction to the ALMA Common Software Framework 
 | Jorge Ibsen
+|
 |-
 | 10:30 - 10:40
 | Coffee break
