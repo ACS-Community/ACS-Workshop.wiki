@@ -45,6 +45,7 @@ Please:
 | '''Day 1. Tuesday, 2015/Aug/18'''
 |
 |
+|
 |-
 | 09:00 - 09:30
 | Welcome and introduction. Who is who. 
@@ -69,6 +70,7 @@ Please:
 | 11:00 - 11.20
 | A walk through ACS functionality
 | Tzu-Chiang Shen 
+|
 |-
 | 11:20 - 12:10 
 | Group Exercise: Setting up the ACS working environment
