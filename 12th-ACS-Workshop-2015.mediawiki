@@ -29,9 +29,11 @@ Please:
 {|
 ! Time
 ! Activity
-! instructor
+! Instructor
+| Presentation
 |-
 | '''Day 0. Monday, 2015/Aug/17'''
+|
 |
 |
 |-
@@ -46,6 +48,7 @@ Please:
 | 09:00 - 09:30
 | Welcome and introduction. Who is who. 
 | Jorge Ibsen
+|
 |-
 | 09:30 - 10:30
 | Introduction to the ALMA Common Software Framework 
@@ -54,10 +57,12 @@ Please:
 | 10:30 - 10:40
 | Coffee break
 | All
+|
 |-
 | 10:40 - 11:00
 | [https://ictwiki.alma.cl/twiki/pub/Main/EleventhAcsWorkshop/02-_ACS_-_Component-Container.pdf Model and Lifecycle Management]
 | Tzu-Chiang Shen
+|
 |-
 | 11:00 - 11.20
 | A walk through ACS functionality
@@ -66,141 +71,176 @@ Please:
 | 11:20 - 12:10 
 | Group Exercise: Setting up the ACS working environment
 | All
+|
 |-
 | 12:10 - 12:30 
 | Project definition and group assignments
 | Jorge Ibsen
+|
 |-
 | 12:30 - 13:30 
 | Lunch break
 | All
+|
 |-
 | 13:30 - 14:00 
 | Project life-cycle and software engineering basics
 | Ruben Soto 
+|
 |-
 | 14:00 - 14:20 
 | Group exercise: Setting up a development environment
 | All
+|
 |-
 | 14:20 - 14:50 
 | Software deployment: The configuration database (Arturo)
 | Arturo Hoffstadt 
+|
 |-
 | 14:50 - 15:20 
 | Demonstration: Setting up a test CDB with simulated components and a simple python component client 
 | Arturo Hoffstadt 
+|
 |-
 | 14:50 - 15:20 
 | Coffe break
 | All
+|
 |-
 | 15:30 - 16:00 
 | Component implementation guidelines
 | Ruben Soto 
+|
 |-
 | 16:00 - 17:15 
 | Group discussion: plans for next day.
 | All
+|
 |-
 | '''Day 2. Wednesday, 2015/Aug/19'''
+|
 |
 |
 |-
 | 09:00 - 09:30
 | Test driven development and automatic unit testing
 | Tzu-Chiang Shen
+|
 |-
 | 09:30 - 10:00
 | Group exercise: First test and commit
 | All
+|
 |-
 | 10:00 - 10:15
 | Group exercise: First integration
 | All
+|
 |-
 | 10:15 - 10:45
 | Logging Systems Error Systems
 | Ruben Soto 
+|
 |-
 | 10:45 - 11:00
 | Coffee break
 | All
+|
 |-
 | 11:00 - 12:30
 | Group exercise: Component functionality development
 | All
+|
 |-
 | 12:30 - 13:30
 | Lunch break
 | All
+|
 |-
 | 13:30 - 13:50
 | Characteristic components: BACI Properties and DevIOs
 | Arturo Hoffstadt
+|
 |-
 | 13:50 - 15:30
 | Group exercise: Component functionality development (continued)
 | All
+|
 |-
 | 15:30 - 15:40
 | Coffee break
 | All
+|
 |-
 | 15:40 - 17:00 
 | Group exercise: Component functionality development (continued)
 | All
+|
 |-
 | 17:00 - 17:20
 | Group exercise: Last integration of the day
 | All
+|
 |-
 | 17:20 - 17:30
 | Group discussion: plans for last day
 | All
+|
 |-
 | '''Day 3. Thursday, 2015/Aug/20'''
+|
 |
 |
 |-
 | 09:00 - 09:30
 | Question and answers from previous day
 | Jorge Ibsen 
+|
 |-
 | 09:30 - 11:00
 | Group exercise: Component functionality development (continued): Logging and error handling additions
 | All
+|
 |-
 | 11:00 - 11:10
 | Coffee break
 | All
+|
 |-
 | 11:10 - 12:10
 | Group exercise: Component functionality development (continued)
 | All
+|
 |-
 | 12:10 - 12:30
 | Discussion: Where do we stand, plans to finish the course project
 | All
+|
 |-
 | 12:30 - 13:30
 | Lunch
 | All
+|
 |-
 | 13:30 - 15:00
 | Group exercise: Finishing the component and test development
 | All
+|
 |-
 | 15:00 - 15:10 
 | Coffee Break
 | All
+|
 |-
 | 15:10 - 17:00
 | Group exercise: Final project integration and testing
 | All
+|
 |-
 | 17:00 - 17:30
 | Round table: Final discussion and conclusions
 | All
+|
 |-
 |}
