@@ -65,7 +65,7 @@ Please:
 | 10:40 - 11:00
 | [https://ictwiki.alma.cl/twiki/pub/Main/EleventhAcsWorkshop/02-_ACS_-_Component-Container.pdf Model and Lifecycle Management]
 | Tzu-Chiang Shen
-|
+| https://ictwiki.alma.cl/twiki/pub/Main/EleventhAcsWorkshop/02-_ACS_-_Component-Container.pdf
 |-
 | 11:00 - 11.20
 | A walk through ACS functionality
