@@ -7,11 +7,14 @@ To run the CentOS VirtualBox virtual machine (64 bits) containing the ACS releas
 
 The machine can be downloaded from [here]( http://csrg.inf.utfsm.cl/~jantogni/centos.ova)
 
+NOTE: Latest version of VirtualBox in Windows 8.1 rendered the machine internet-less. We switched to VM-Ware (please ignore any mention to VirtualBox in this document)
+NOTE2: It seems that VM with less than 4 GB of RAM triggers a bug in ACS. If during the `acsStart` command, logging service fails to start, this can be fixed by removing the `-SourceThreads 1` option in file `/alma/ACS-2014.6/ACSSW/config/svc/defaultNotify.svc.conf`
+
 ### Network
 
 The network is configured to assign a fixed IP address to each virtual machine.
 
-Instructions to change the hostname of your virtual machine can be found in this article: http://www.rackspace.com/knowledge_center/article/centos-hostname-change. To facilitate name resolution, the hosts file in your virtual box should include an entry for each virtual machine used during the course:
+Instructions to change the hostname of your virtual machine can be found in this [article](http://www.rackspace.com/knowledge_center/article/centos-hostname-change). To facilitate name resolution, edit as root the `/etc/hosts` file in your virtual machine, including an entry for each virtual machine used during the course:
 
 ~~~
 # virtual machine <vm_name>
@@ -35,7 +38,7 @@ The following unix users will be used in the course during the development. In c
 * `teamd1`: database development
 * `teamd2`: database development
 
-Add them to your machine using the =useradd= command:
+Add them to your machine using the `useradd` command:
 
 ~~~
 root:> useradd -g alma <user>
@@ -81,9 +84,9 @@ vm64 teami:~ 1 >
 1. Start the ACS Command Center typing `acscommandcenter ` at the command line
 1. Start ACS services and manager pressing the start button on the GUI. Alternatively, type `acsStart` at the command line
 1. Start containers. ACS default demo containers are named:
- * `bilboContainer `(C++)
- * `frodoContainer `(Java)
- * `aragornContainer `(Python)
+ * `bilboContainer` (C++)
+ * `frodoContainer` (Java)
+ * `aragornContainer` (Python)
 1. You can use the ACS Command Center or alternatively the following command lines:
 
 ~~~
@@ -165,7 +168,7 @@ user> getTemplate
 ~~~
 
 and navigate the text menu as follows:
-*  `directoryStructure -> create WS_MODROOT area  ->  <module_name>`
+* `directoryStructure -> create WS_MODROOT area  ->  <module_name>`
 
 Inside the ICD module, run the makefile to compile the IDL files and generate all stubs and skeletons.
 
