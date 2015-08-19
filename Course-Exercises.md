@@ -179,7 +179,7 @@ user> cd ˜/<local repository>/<module name>/src
 user> make clean all install 
 ~~~
 
-## Group Exercise #3: LOS Development
+## Group Exercise #3: OSTM Development
 
 ### First Day
 
