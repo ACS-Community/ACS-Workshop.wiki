@@ -3,7 +3,9 @@ This page contains information about the general setup for the course project an
 # General Setup
 
 ## Course virtual machine 
-To run the CentOS VirtualBox virtual machine (64 bits) containing the ACS release you'll need the latest version of VirtualBox (linux, windows). To reduce the load on the host machine, you may choose to run at user level 3 (no graphical environment). In this case, your host environment should be able to open an xterm and ssh connections to the guest OS.
+To run the CentOS VirtualBox virtual machine (64 bits) containing the ACS release 2014.6 you'll need the latest version of VirtualBox (linux, windows). To reduce the load on the host machine, you may choose to run at user level 3 (no graphical environment). In this case, your host environment should be able to open an xterm and ssh connections to the guest OS.
+
+The machine can be downloaded from [here]( http://csrg.inf.utfsm.cl/~jantogni/centos.ova)
 
 ### Network
 
@@ -11,9 +13,10 @@ The network is configured to assign a fixed IP address to each virtual machine.
 
 Instructions to change the hostname of your virtual machine can be found in this article: http://www.rackspace.com/knowledge_center/article/centos-hostname-change. To facilitate name resolution, the hosts file in your virtual box should include an entry for each virtual machine used during the course:
 
-`# virtual machine <vm_name>`
-
-`192.168.0.XXX   <vm_name>.<domain> <vm_name>`
+~~~
+# virtual machine <vm_name>
+192.168.0.XXX   <vm_name>.<domain> <vm_name>
+~~~
 
 ### `alma` unix group
 
