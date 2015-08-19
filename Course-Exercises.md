@@ -198,6 +198,8 @@ The tasks for the second day are to create a first automatic component test, a f
 
 ## Group Exercise #4: OSTM Integration
 
+### Third Day
+
 The task for the third day is to add errors and logging to each component and fully integrate the system to run an automatic observation. Progress metrics are:
 * 30% Logging and Error handling coding
 * 60% Integrated test before lunch, identifying critical path
