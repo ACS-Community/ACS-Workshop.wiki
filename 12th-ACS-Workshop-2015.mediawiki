@@ -136,9 +136,21 @@ Please:
 |Universidad de la Frontera
 |Integration
 |-
-|NN
-|Organization
-|TBA
+|Jorge Ibsen
+|ALMA Observatory/ESO
+|Relator
+|-
+|Tzu-Chiang Shen
+|ALMA Observatory
+|Relator
+|-
+|Ruben Soto
+|ALMA Observatory
+|Relator
+|-
+|Arturo Hoffstadt
+|ALMA Observatory
+|Relator
 |}
 
 == Agenda ==
