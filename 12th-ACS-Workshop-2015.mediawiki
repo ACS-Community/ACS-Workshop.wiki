@@ -15,6 +15,7 @@ Please:
 ! Name
 ! Institution
 ! Group
+|-
 |Camila Martinez
 |Universidad de la Frontera
 |Base de Datos (Java)
