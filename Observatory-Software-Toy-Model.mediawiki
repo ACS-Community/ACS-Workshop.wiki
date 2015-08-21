@@ -67,6 +67,7 @@ The following two communication diagrams illustrate the two main use cases to be
 ==== Proposal Lifecycle ====
 [[Proposal-Lifecycle-web.png||]]
 ====  Automatic Proposal Execution ====
+[[Automatic-Proposal-Executions-web2.png||]]
 
 == Development Teams ==
 
