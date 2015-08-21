@@ -137,19 +137,19 @@ Please:
 |Integration
 |-
 |Jorge Ibsen
-|ALMA Observatory/ESO
+|European Southern Observatory
 |Relator
 |-
 |Tzu-Chiang Shen
-|ALMA Observatory
+|Joint ALMA Observatory
 |Relator
 |-
 |Ruben Soto
-|ALMA Observatory
+|Joint ALMA Observatory
 |Relator
 |-
 |Arturo Hoffstadt
-|ALMA Observatory
+|Joint ALMA Observatory
 |Relator
 |}
 
