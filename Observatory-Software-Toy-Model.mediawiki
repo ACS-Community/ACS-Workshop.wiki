@@ -65,7 +65,7 @@ The implementation languages will be specified taking into account participants 
 The following two communication diagrams illustrate the two main use cases to be implemented for this project.
 
 ==== Proposal Lifecycle ====
-[[File:Proposal-Lifecycle-web.png||]]
+[[Proposal-Lifecycle-web.png||]]
 ====  Automatic Proposal Execution ====
 
 == Development Teams ==
