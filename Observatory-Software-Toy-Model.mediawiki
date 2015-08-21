@@ -65,9 +65,9 @@ The implementation languages will be specified taking into account participants 
 The following two communication diagrams illustrate the two main use cases to be implemented for this project.
 
 ==== Proposal Lifecycle ====
-Figure to be added
+[[File:Proposal-Lifecycle-web.png||]]
 ====  Automatic Proposal Execution ====
-Figure to be added
+
 == Development Teams ==
 
 The work will be divided in component development teams of 2 to 3 persons each, plus an integration team. Each team has to be ready to negotiate the scope of its portion if needed to be able to meet the deadline (which is fixed). The teams role and responsibilities are the following: 
