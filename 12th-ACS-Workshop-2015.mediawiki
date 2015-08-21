@@ -14,11 +14,126 @@ Please:
 {|
 ! Name
 ! Institution
-! Experience
+! Group
+|Camila Martinez
+|Universidad de la Frontera
+|Base de Datos (Java)
 |-
+|Juan Cuevas
+|Universidad de la Frontera
+|Base de Datos (Java)
+|-
+|Javier Martinez 
+|Universidad de la Frontera
+|Base de Datos (Java)
+
+|-
+|Joaquin Gebauer
+|Universidad de la Frontera
+|Scheduler (Java)
+|-
+|Jonathan Gutiérrez
+|Universidad de la Frontera
+|Scheduler (Java)
+|-
+|Felipe Pérez 
+|Universidad de la Frontera
+|Scheduler (Java)
+|-
+|Pablo Valenzuela 
+|Universidad de la Frontera
+|Scheduler (Java)
+|-
+
+|Javier Fuentes
+|Universidad de la Frontera
+|Telescopio1 (C++)
+|-
+|Alonso Sandoval
+|Universidad Técnica Federico Santa María
+|Telescopio1 (C++)
+|-
+|Paulina Unanue 
+|Universidad de Concepcion
+|Telescopio1 (C++)
+
+|-
+|Claudio Rivera
+|Universidad de la Frontera
+|Telescopio 2 (Java)
+|-
+|Diego Pino
+|Universidad de la Frontera
+|Telescopio 2 (Java)
+|-
+|Zimri Jarpa 
+|Universidad de la Frontera
+|Telescopio 2 (Java)
+|-
+|Ismael Gajardo 
+|Universidad de la Frontera
+|Telescopio 2 (Java)
+
+|-
+|Diego Rojas
+|Universidad de la Frontera
+|Instrumento1 (Java)
+|-
+|Diego Zenteno
+|Universidad Técnica Federico Santa María
+|Instrumento1 (Java)
+|-
+|Nelson Matamala 
+|Universidad de Concepcion
+|Instrumento1 (Java)
+
+|-
+|Ricardo Barrientos
+|Universidad de la Frontera
+|Instrumento2 (C++)
+|-
+|Andres Ávila
+|Universidad Técnica Federico Santa María
+|Instrumento2 (C++)
+|-
+|David Torres 
+|Universidad de Concepcion
+|Instrumento2 (C++)
+
+|-
+|Marcelo Esperguel
+|Universidad de la Frontera
+|Consola1 (Java)
+|-
+|Domingo Obreque
+|Universidad de la Frontera
+|Consola1 (Java)
+|-
+|Raphael Verdugo 
+|Universidad de la Frontera
+|Consola1 (Java)
+
+|-
+|Cristofer Cartes
+|Universidad de la Frontera
+|Consola2 (Java)
+|-
+|Arturo Zapata
+|Universidad de la Frontera
+|Consola2 (Java)
+|-
+|Patricio Galeas 
+|Universidad de Concepcion
+|Consola2 (Java)
+|-
+
 |Mario Garces
 |Joint ALMA Observatory
-|C++, Java, Python
+|Integration
+|-
+|Jorge Barrios
+|Universidad de la Frontera
+|Integration
 |-
 |NN
 |Organization
