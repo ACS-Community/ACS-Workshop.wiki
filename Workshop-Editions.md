@@ -1,9 +1,8 @@
 ## Upcoming Workshops
 
-- [12th ACS Workshop 2015 (August 17 to 20 2015, Universidad La Frontera, Temuco, Chile)] (12th ACS Workshop 2015)
-
 ## Past Workshops
 
+- [12th ACS Workshop 2015 (August 17 to 20 2015, Universidad La Frontera, Temuco, Chile)] (12th ACS Workshop 2015)
 - [11th ACS Workshop and Advanced Course 2014 (Garching, Germany)] (https://ictwiki.alma.cl/twiki/bin/view/Main/EleventhAcsWorkshop)
  - [Course code repo](https://github.com/ACS-Community/ACS-Workshop/tree/OSTM-2014)
 - [10th ACS Workshop 2014 (Sao Paulo, Brazil)](https://www.llamaobservatory.org/do/view/Computing/ACSTrainingCourse)
