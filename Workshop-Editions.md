@@ -1,4 +1,5 @@
 ## Upcoming Workshops
+- [13th ACS Workshop 2016 (August 8 to 12 2016, ALMA Offices in Santiago, Chile)] (13th ACS Workshop 2016)
 
 ## Past Workshops
 
