@@ -36,7 +36,7 @@
 ## Language Mappings
    * [Language Mappings Specifications](https://www.omg.org/spec/category/language-mapping)
       * [C++](https://www.omg.org/spec/CPP)
-      * [Java](hhttps://www.omg.org/spec/I2JAV)
+      * [Java](https://www.omg.org/spec/I2JAV)
       * [Python](https://www.omg.org/spec/PYTH/)
    * [Basic C++ Mapping](http://docs.oracle.com/cd/E13211_01/wle/cref/member.htm)
    * [Basic Java Mapping](http://documentation.progress.com/output/Iona/orbix/gen3/33/html/orbix33java_pguide/Mapping31.html)
