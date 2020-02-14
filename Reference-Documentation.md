@@ -28,16 +28,16 @@
    * [Advanced CORBA Programming with C++](http://www.amazon.com/Advanced-CORBA-R-Programming-C/dp/0201379279/ref=sr_11_1/103-6613252-1796602?ie=UTF8&qid=1183367031&sr=11-1), Michi Henning, Steve Vinoski, Addison-Wesley, ISBN 0-201-37927-9.
 
 ## Adaptive Communication Environment (ACE)
-   * [ACE site](http://www.cs.wustl.edu/~schmidt/ACE.html)
+   * [ACE site](http://www.dre.vanderbilt.edu/~schmidt/ACE.html)
    * [The ACE Programmer's Guide: Practical Design Patterns for Network and Systems Programming](http://www.amazon.com/ACE-Programmers-Guide-Practical-Programming/dp/0201699710/ref=pd_sim_b_1_img/103-6613252-1796602?ie=UTF8&qid=1183367031&sr=11-1), Stephen D. Huston, James CE Johnson, Umar Syyid, Addison-Wesley Professional, ISBN 0-201-69971-0.
    * [C++ Network Programming, Vol. 1: Mastering Complexity with ACE and Patterns](http://www.amazon.com/Network-Programming-Vol-Mastering-Complexity/dp/0201604647/ref=pd_sim_b_1_img/103-6613252-1796602?ie=UTF8&qid=1183367031&sr=11-1), Douglas C. Schmidt, Stephen D. Huston, Addison-Wesley Professional, ISBN 0-201-60464-7.
    * [C++ Network Programming, Volume 2: Systematic Reuse with ACE and Frameworks](http://www.amazon.com/Network-Programming-Systematic-Reuse-Frameworks/dp/0201795256/ref=pd_bxgy_b_img_b/103-6613252-1796602?ie=UTF8&qid=1183367031&sr=11-1), Douglas C. Schmidt, Stephen D. Huston, Addison-Wesley Professional, ISBN 0-201-79525-6.
 
 ## Language Mappings
-   * [Language Mappings Specifications](http://www.omg.org/technology/documents/idl2x_spec_catalog.htm)
-      * [C++](http://www.omg.org/technology/documents/formal/c++.htm)
-      * [Java](http://www.omg.org/technology/documents/formal/omg_idl_to_java_language_mapping.htm)
-      * [Python](http://www.omg.org/technology/documents/formal/python.htm)
+   * [Language Mappings Specifications](https://www.omg.org/spec/category/language-mapping)
+      * [C++](https://www.omg.org/spec/CPP)
+      * [Java](hhttps://www.omg.org/spec/I2JAV)
+      * [Python](https://www.omg.org/spec/PYTH/)
    * [Basic C++ Mapping](http://docs.oracle.com/cd/E13211_01/wle/cref/member.htm)
    * [Basic Java Mapping](http://documentation.progress.com/output/Iona/orbix/gen3/33/html/orbix33java_pguide/Mapping31.html)
       * In Java the array is simply an array of the user defined type
